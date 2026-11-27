@@ -1,10 +1,8 @@
-## Maxime Roy
+  ## Maxime Roy
 
-Senior software engineer · **C++ · Qt/QML · C# MVVM**. I build the application layer
-between hardware and people: **medical devices** (IEC 62304, ISO 13485, FDA 510(k))
-and **machine vision**.
+  Software & AI Engineer. Background: C++/Qt desktop applications, CI/CD, machine vision, imaging and
+  medical-device software.
 
-Current work lives at **[@artificemachine](https://github.com/artificemachine)** —
-AI developer tooling and the harness around AI models.
+  **[@artificemachine](https://github.com/artificemachine)** is my personal project for my own AI work.
 
-📍 Montreal, Canada · Valencia, Spain · FR/EN · 🔗 [artificemachine.com](https://artificemachine.com)
+  🔗 [artificemachine.com](https://artificemachine.com)
